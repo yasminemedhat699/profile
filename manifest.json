@@ -1,0 +1,95 @@
+{
+    "name": "Yasmine Medhat - Professional Portfolio",
+    "short_name": "Yasmine",
+    "description": "بروفايل احترافي لياسمين مدحت - مطورة ويب متخصصة",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "icons": [{
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-192-maskable.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icon-512-maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "screenshots": [{
+            "src": "/screenshot1.png",
+            "sizes": "540x720",
+            "type": "image/png",
+            "form_factor": "narrow"
+        },
+        {
+            "src": "/screenshot2.png",
+            "sizes": "1280x720",
+            "type": "image/png",
+            "form_factor": "wide"
+        }
+    ],
+    "categories": [
+        "business",
+        "productivity"
+    ],
+    "shortcuts": [{
+            "name": "عن نفسي",
+            "short_name": "عني",
+            "description": "اقرأ عني",
+            "url": "#about",
+            "icons": [{
+                "src": "/icon-96.png",
+                "sizes": "96x96"
+            }]
+        },
+        {
+            "name": "المشاريع",
+            "short_name": "أعمالي",
+            "description": "شاهد مشاريعي",
+            "url": "#projects",
+            "icons": [{
+                "src": "/icon-96.png",
+                "sizes": "96x96"
+            }]
+        },
+        {
+            "name": "التواصل",
+            "short_name": "تواصل",
+            "description": "تواصل معي",
+            "url": "#contact",
+            "icons": [{
+                "src": "/icon-96.png",
+                "sizes": "96x96"
+            }]
+        }
+    ],
+    "share_target": {
+        "action": "/share",
+        "method": "POST",
+        "enctype": "multipart/form-data",
+        "params": {
+            "title": "title",
+            "text": "text",
+            "url": "url"
+        }
+    },
+    "preferences_related_applications": false
+}

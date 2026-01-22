@@ -1,0 +1,12 @@
+# Robots.txt Configuration
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://yourdomain.com/sitemap.xml
